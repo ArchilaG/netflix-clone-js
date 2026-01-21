@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <section class="registrarse">
+
+        <div class="enviados">
+            <h2>Resgistrarse</h2>
+            <form id="validacionRegistro" action="submit">
+                <input id = "emailRegistro"type="email" placeholder="Ingrese un correo">
+                <input type="text" placeholder="Ingrese un usuario"> <br> <br>
+                <input id="passwordPrimera" type="password" placeholder="Ingrese una contraseña">
+                <input id="passwordSegunda" type="password" placeholder="Ingrese nuevamente la contraseña">
+                <div id="advertencia">
+
+                </div>
+                <br> <br>
+                <div id="recordar">
+                    <input  style="cursor: pointer;" id = "valorRecordar" type="checkbox">Recordarme<br>
+                </div>
+                <input type="submit" id="enviado" style="cursor: pointer;" value="Registrarme"></input>
+
+            </form>
+
+        </div>
+        <div>
+            <a class="regresar" href="index.html">Regresar</a>
+        </div>
+    </section>
+
+
+    <script src="js/register.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,250 @@
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.inicio_seccion {
+    border: solid 1px;
+    margin: 100px auto;
+    max-width: 500px;
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: rgb(3, 3, 3);
+    color: red;
+    font-size: 20px;
+}
+
+.inicio_seccion .titulo span {
+    font-size: 50px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.inicio_seccion input {
+    border: solid 1px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(66, 59, 59);
+    color: white;
+    border-color: rgb(66, 59, 59);
+    margin: 5px 0;
+}
+
+#btn-see {
+    border: none;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+#btn-see:hover {
+    transition: 1s;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    border: solid 1px;
+}
+
+.iniciar {
+    display: grid;
+    grid-template-columns: auto;
+    background-color: red;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 20px;
+    margin: 10px 100px;
+}
+
+#btn-iniciar {
+    border: none;
+    background: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#register {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+#register:hover {
+    color: red;
+}
+
+/* Parte de usuarios */
+#card-usuarios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 50px;
+}
+
+#card-usuarios div {
+    padding: 20px;
+    border: solid 1px white;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+#card-usuarios div:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+
+/* Parte de peliculas */
+.body-catalogo {
+    background-color: black;
+}
+
+.peliculas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.peliculas .pelicula {
+    background-color: red;
+    border: solid 1px white;
+    border-radius: 20px;
+    cursor: pointer;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.peliculas img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px 20px 0 0;
+}
+
+.pelicula:hover {
+    transition: 0.5s;
+    transform: scale(1.02);
+}
+
+/* Registro */
+.registrarse {
+    display: flex;
+    flex-direction: column;
+    border: solid 1px;
+    margin: 50px auto;
+    max-width: 500px;
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: rgb(3, 3, 3);
+    color: red;
+    font-size: 20px;
+}
+
+.registrarse .enviados {
+    border: solid 1px white;
+    padding: 20px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.registrarse input {
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgb(66, 59, 59);
+    color: white;
+    border: none;
+}
+
+#enviado {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+#enviado:hover {
+    transition: 1s;
+    background-color: red;
+}
+
+#registro-exitoso {
+    border-radius: 20px;
+    border: solid 1px green;
+    padding: 20px;
+    margin-top: 10px;
+    color: green;
+}
+
+.regresar {
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    display: block;
+    margin-top: 20px;
+}
+
+.regresar:hover {
+    transition: 1s;
+    text-decoration: underline;
+}
+
+#recordar {
+    color: aliceblue;
+    font-size: 15px;
+    margin: 10px 0;
+}
+/* Contenedor para el password */
+.password-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 300px; 
+    margin: 0 auto;
+}
+
+.password-container input {
+    width: 100%;
+    padding-right: 45px; 
+}
+
+#btn-see {
+    position: absolute;
+    right: 10px;
+    border: none;
+    color: white;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+#btn-see:hover {
+    color: red;
+    background: none;
+}
+
+
+.mensaje-exito {
+    background-color: #2ecc71;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
